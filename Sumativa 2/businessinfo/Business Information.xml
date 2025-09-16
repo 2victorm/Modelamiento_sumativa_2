@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<BusinessInfoDesign class="oracle.dbtools.crest.model.businessinfo.BusinessInfoDesign" name="Business Information" id="BE7A2E45-5003-E928-DEE7-B93391C8A770">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:12:26 UTC</createdTime>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</BusinessInfoDesign>

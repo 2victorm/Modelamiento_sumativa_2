@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A5D01EFD-6548-3A49-158A-030250C90643" containerWithKeyObject="90A7CE38-BB0D-84FF-1430-1A385A8BB27F" localFKIndex="8131EAE4-3742-E5BC-013B-13393061795D" name="MEDICO_PREVISION_FK">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>65E0ECE5-E598-1807-E3A2-12BFFCFBAB1A</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<referredTableLongName>PREVISION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>BCF0ED91-2C2D-0A09-3CC0-71289679F084</referredTableID>
+<keyObject>8DBA1A5B-5013-20C0-FE48-4625C6B0B232</keyObject>
+<referredKeyID>8DBA1A5B-5013-20C0-FE48-4625C6B0B232</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idPrevision</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

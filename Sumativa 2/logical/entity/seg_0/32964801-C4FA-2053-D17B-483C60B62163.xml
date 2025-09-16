@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="32964801-C4FA-2053-D17B-483C60B62163" name="AFP">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:33 UTC</createdTime>
+<generatorID>44F45D5A-7E93-F232-BC50-169F08A5BF4A</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="idAFP" id="1B20655B-9556-E1B4-F6E6-D7F7DFB44B3F">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:33 UTC</createdTime>
+<generatorID>7D6B67B2-8F4F-054D-E1B2-32C6E7E3399B</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="7AA60F1E-151E-EE70-786A-9DB5C62A29A8">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:33 UTC</createdTime>
+<generatorID>E63B5554-D61B-F314-FE2A-BBB1BE1844DA</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C14B9663-A43E-D509-E8B2-832038052911" name="PK AFP">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:33 UTC</createdTime>
+<generatorID>829D3E50-CF71-9E81-7EF8-B66D4A7854B0</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>1B20655B-9556-E1B4-F6E6-D7F7DFB44B3F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

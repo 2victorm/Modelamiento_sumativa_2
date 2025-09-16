@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="0169035F-EA1B-8F7C-D05B-6C775D225B73" name="UNIDAD">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>266E6D5E-BF5F-F65C-305D-F7B5B2D1B4E4</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="1B13DB2D-74BC-CBBD-097F-42F6EE68A73F" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="idUnidad" id="02FC8D29-1FF1-B44F-5EB8-961E7AD48AA0">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>0EA60B3C-2CFF-7832-D5BC-7D2DC385BB7B</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="1B13DB2D-74BC-CBBD-097F-42F6EE68A73F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="F35EBFCF-FBCE-647C-3D68-C2DD5CC31D0A">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>773B73B8-B196-864F-F887-9494C3861599</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="1B13DB2D-74BC-CBBD-097F-42F6EE68A73F" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="09F3404E-0D0C-17A3-9433-E37C133D4B56" name="PK UNIDAD">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>9570158E-F43C-0059-6D1A-6072D9F773B9</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="1B13DB2D-74BC-CBBD-097F-42F6EE68A73F" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>02FC8D29-1FF1-B44F-5EB8-961E7AD48AA0</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

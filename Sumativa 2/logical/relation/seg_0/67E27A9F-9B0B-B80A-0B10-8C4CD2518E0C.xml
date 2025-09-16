@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_CITA_MODALIDAD" directorySegmentName="seg_0" id="67E27A9F-9B0B-B80A-0B10-8C4CD2518E0C">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>1E11CCB1-119D-7C39-BCC8-5C49CED9350A</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="1B13DB2D-74BC-CBBD-097F-42F6EE68A73F" value="true"/>
+</engineerTo>
+<sourcePk>ED75B929-C4A5-6694-0B85-2391CD84488F</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>1609F0E9-4894-4942-A6DF-F14F8211F695</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>F438F940-9595-F12D-3A12-1A9DBD27F005</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,50 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BCF0ED91-2C2D-0A09-3CC0-71289679F084" name="PREVISION">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>0FA136A0-BBEE-1BCB-2568-E8674D86A431</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idPrevision" id="22FC48DD-D338-A75D-0786-9E21271F5A81">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>8B46DE4C-2EA5-9CA0-70FA-16C432A68F2E</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="CC4B6806-6438-A07A-B7D2-FC4F2973941D">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>08B1EE3F-BE58-8385-7381-FF8BAAA3A61B</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8DBA1A5B-5013-20C0-FE48-4625C6B0B232" name="PREVISION_PK">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>EEA2D635-DCF5-E4DA-BFD1-9CAA67E897D8</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="22FC48DD-D338-A75D-0786-9E21271F5A81"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

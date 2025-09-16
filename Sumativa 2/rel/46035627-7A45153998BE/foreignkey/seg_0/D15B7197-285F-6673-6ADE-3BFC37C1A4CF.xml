@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="D15B7197-285F-6673-6ADE-3BFC37C1A4CF" containerWithKeyObject="6BA67F1E-3778-6D92-E2EB-CE272A9A57DB" localFKIndex="66895605-7299-C845-603A-F68EF737D847" name="DERIVACION_ESPECIALIDAD_FK">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>9DF3DEBA-FD34-6471-A845-60CEFF5293BE</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<referredTableLongName>ESPECIALIDAD</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>5F6F1AF2-6AF4-5FCD-565F-0FCC2B6C62AA</referredTableID>
+<keyObject>F5E7CFEC-5ABE-E62F-0019-E24AB1D07FF2</keyObject>
+<referredKeyID>F5E7CFEC-5ABE-E62F-0019-E24AB1D07FF2</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idEspecialidad</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

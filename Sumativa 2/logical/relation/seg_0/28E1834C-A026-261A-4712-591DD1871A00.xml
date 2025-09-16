@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_MEDICO_AFP" directorySegmentName="seg_0" id="28E1834C-A026-261A-4712-591DD1871A00">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>CD0685B9-6AC5-90E0-35AF-4D542E2F852D</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="1B13DB2D-74BC-CBBD-097F-42F6EE68A73F" value="true"/>
+</engineerTo>
+<sourcePk>C14B9663-A43E-D509-E8B2-832038052911</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>32964801-C4FA-2053-D17B-483C60B62163</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>B642DF12-8B9F-00FA-F773-27A29CD92E17</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="6B81AD04-2F61-88D9-774D-9A60767B2EC8">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:12:26 UTC</createdTime>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>

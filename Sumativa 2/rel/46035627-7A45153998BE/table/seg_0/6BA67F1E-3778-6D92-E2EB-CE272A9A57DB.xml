@@ -1,0 +1,145 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6BA67F1E-3778-6D92-E2EB-CE272A9A57DB" name="DERIVACION">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>F00FFB5E-E194-138A-1AE4-B246CCAC29DD</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idDerivacion" id="120163DA-DADE-E987-F5C8-3F7AA7EE422C">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>A5F77269-E780-2457-E6DA-C281D239C48F</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="idAtencion" id="0752AB54-6BB8-049F-74E9-19138EF84362">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>CEED39A7-F5E6-F8D8-2C5F-C9E2288EBCD7</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1D363D71-2396-4ADB-F0F9-AD88DCD82D0F" referredColumn="94D08CB0-4FDB-487A-D7D7-386741B337C7"/>
+</associations>
+</Column>
+<Column name="idEspecialidad" id="CB2CD937-6B99-0FE8-17CF-88CB04BCF73D">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>8203E9D1-5EBC-BEF9-F37A-5772CAE42EF7</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D15B7197-285F-6673-6ADE-3BFC37C1A4CF" referredColumn="3ACFD715-EAE2-574A-AC80-55729EC5AF9A"/>
+</associations>
+</Column>
+<Column name="motivo" id="BD44025F-30D8-A97A-5A57-AF00FA2D4E05">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>BB3CA6CA-278B-F4A4-D7BD-78F30417C3A2</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>400</dataTypeSize>
+<ownDataTypeParameters>400,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha" id="1FF4BB29-14F6-867F-51CA-65AC31B1C980">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>E1C135CB-8CF3-9866-AFE4-9042A6327396</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IdMedico" id="F087ABE6-AF7B-0BCD-CCFE-C604792375DA">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>E5786F36-3DE6-B541-1CC9-E2C9EE200F8A</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8AE9FE72-1CBE-6149-3DD8-914BD6985F54" referredColumn="140E43B8-E016-7D29-304B-25C4A03DEAAC"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="8A66530E-C58D-36B8-3242-AC5464DD21BD" name="PK_DERIVACION">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>D7330D4B-F180-005C-490A-4DE9592B1C71</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="120163DA-DADE-E987-F5C8-3F7AA7EE422C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="60C25D79-D138-82C2-EA20-C4EA621BB2FE" name="DERIVACION_ATENCION_FK">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>BEBFA5E7-0B50-07A7-A39B-DBB0CDF8EC05</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0752AB54-6BB8-049F-74E9-19138EF84362"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="66895605-7299-C845-603A-F68EF737D847" name="DERIVACION_ESPECIALIDAD_FK">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>9DF3DEBA-FD34-6471-A845-60CEFF5293BE</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CB2CD937-6B99-0FE8-17CF-88CB04BCF73D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="EC962BFE-A9CF-18E8-1708-C67441B4CCFB" name="DERIVACION_MEDICO_FK">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>EE92C96B-8E51-F64F-81AA-F5B272F191A1</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F087ABE6-AF7B-0BCD-CCFE-C604792375DA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

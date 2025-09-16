@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="8AE9FE72-1CBE-6149-3DD8-914BD6985F54" containerWithKeyObject="6BA67F1E-3778-6D92-E2EB-CE272A9A57DB" localFKIndex="EC962BFE-A9CF-18E8-1708-C67441B4CCFB" name="DERIVACION_MEDICO_FK">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>EE92C96B-8E51-F64F-81AA-F5B272F191A1</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<referredTableLongName>MEDICO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>90A7CE38-BB0D-84FF-1430-1A385A8BB27F</referredTableID>
+<keyObject>7950653F-DE8F-1E6C-CE4D-9361976FBB06</keyObject>
+<referredKeyID>7950653F-DE8F-1E6C-CE4D-9361976FBB06</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>IdMedico</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

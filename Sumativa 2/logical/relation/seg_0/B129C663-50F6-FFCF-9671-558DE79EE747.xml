@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_CITA_MEDICO" directorySegmentName="seg_0" id="B129C663-50F6-FFCF-9671-558DE79EE747">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>D5E4B942-1CB8-14DB-E17A-4EAB4576D5C7</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<sourcePk>E07A27D3-BA47-C033-6BF3-8DAF2278851B</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B642DF12-8B9F-00FA-F773-27A29CD92E17</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>F438F940-9595-F12D-3A12-1A9DBD27F005</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

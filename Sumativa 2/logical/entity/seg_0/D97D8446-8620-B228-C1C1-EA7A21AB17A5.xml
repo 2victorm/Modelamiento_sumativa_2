@@ -1,0 +1,120 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D97D8446-8620-B228-C1C1-EA7A21AB17A5" name="PAGO">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>2F736789-CB3C-4302-7ED4-4C9D0B39D770</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="idPago" id="C099AA5D-A28C-06C1-9114-01A7DD1CA721">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>855412E8-8184-FD57-C9BF-04582CB86D85</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="idAtencion" id="AD3A742B-FDA4-5E75-07CD-31A23817F2A1">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>5520B2DD-80BE-8F55-A81D-43620CC63555</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<referedAttribute>79B33A06-91CF-B9BE-DAA0-8F27949B8474</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="monto" id="46700B50-D3EE-E74B-7ED6-DF8F457118F6">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>8C62AE1B-5A90-28A9-149E-E5F9B01FF1F5</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,20,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="idTipoPago" id="1CE5A6CD-2BB0-B510-9704-F7CF3DD07035">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>FC807548-6844-398E-DEDD-67EA38D574FF</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<referedAttribute>8CC3D104-7544-7B4D-BA0B-EF299DAD203E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,10,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fechaPago" id="9AA6196E-4179-27BF-D164-0B95264CA0F3">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>CAC3FF83-5228-03F4-F631-DFE1B08A0820</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="DC60CE5A-D92F-D0E3-4EF2-FE563DEDE8F5" name="PK PAGO">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>166EBB94-D700-D2BB-11C1-4F544CA03F4F</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>C099AA5D-A28C-06C1-9114-01A7DD1CA721</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="A2E5C183-CFDE-B16A-7CC2-F8259AF19EE6" name="UQ PAGO ATENCION">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>A4447374-90D1-3335-1B29-899FBAFFDCC3</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<usedAttributes>
+<attributeRef>AD3A742B-FDA4-5E75-07CD-31A23817F2A1</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

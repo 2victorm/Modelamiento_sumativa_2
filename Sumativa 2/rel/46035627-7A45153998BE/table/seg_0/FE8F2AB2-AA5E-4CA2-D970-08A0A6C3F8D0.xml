@@ -1,0 +1,77 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="FE8F2AB2-AA5E-4CA2-D970-08A0A6C3F8D0" name="COMUNA">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>B3B393CD-E87E-4096-C4E9-39266530B3EB</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idComuna" id="379AF5EA-94AA-C14E-D5A6-F1C9633B8D4E">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>60148C5D-37F4-7C2E-E625-FE9F98F3742C</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="343C9606-BABF-B0EF-A333-01585D25AA55">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>83F4DE67-3238-E8EE-40B4-0DA74C5B7175</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="idRegion" id="C755EECF-754D-1648-EDE2-7CF75613CF62">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>38F93924-9B37-E38D-168B-E17C4AB63E9A</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C4FC17C0-064A-1E70-B213-69A60AF5BAE4" referredColumn="34D4E7AD-CC62-50FC-7F1D-579FE3DCD625"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="337EC240-C4DA-7727-74C9-BD0348B58AB5" name="PK_COMUNA">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>8048507D-609B-90E7-33CE-579036A80530</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="379AF5EA-94AA-C14E-D5A6-F1C9633B8D4E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BAB3819C-D6AA-5844-5F0D-C521D894FF01" name="COMUNA_REGION_FK">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>6851B293-9670-13F5-0EC5-869598791CED</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C755EECF-754D-1648-EDE2-7CF75613CF62"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

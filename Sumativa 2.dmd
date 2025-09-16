@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Sumativa 2" id="7E058619-2820-E993-729E-4518474F5902" version="3.5">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:12:26 UTC</createdTime>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>7E058619-2820-E993-729E-4518474F5902</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="C3722893-4ACD-3D07-4097-B7336034C5EF">
+<designStoragePath>C:\centro_medico_san_rafael_ampliado</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

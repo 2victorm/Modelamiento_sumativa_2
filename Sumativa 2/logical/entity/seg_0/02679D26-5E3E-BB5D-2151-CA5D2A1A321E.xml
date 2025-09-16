@@ -1,0 +1,79 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="02679D26-5E3E-BB5D-2151-CA5D2A1A321E" name="MEDICO SUPERVISOR">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>3A492930-7367-1C47-77C1-DFEA3E96ED09</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="fechaInicio" id="499FFC3A-EA4B-823B-06D5-13BC1473AEAD">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>B0B5DBB7-854A-4CEC-F0EC-9C567CA21683</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fechaFin" id="90838442-F4FB-3775-7C82-62534C87E1BB">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>E22C994B-8A2D-661F-7F24-1C6CD1733AE4</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="IdMedico" id="0DF6C903-6DBA-4CD9-1526-20FC4237CFAD">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 22:32:15 UTC</createdTime>
+<generatorID>33B85FB9-7B4D-921F-FF32-4AECD0E64E48</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<referedAttribute>8CBBCEF5-AF57-6583-B6CA-438CD5DFB855</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="F18007A5-E135-2C51-BB54-75CFC7FF7BCC" name="PK MEDICO SUPERVISOR">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>29050768-B4B3-5A45-4C88-9A49B67A9215</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0DF6C903-6DBA-4CD9-1526-20FC4237CFAD</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

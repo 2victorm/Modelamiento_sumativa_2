@@ -1,0 +1,80 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1E48A7A6-DCDA-4F9F-1F65-9FEB8B6620F1" name="MEDICO_SUPERVISOR">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>02679D26-5E3E-BB5D-2151-CA5D2A1A321E</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="fechaInicio" id="C8266999-F9F1-0ED4-9261-A002AEA509D1">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>499FFC3A-EA4B-823B-06D5-13BC1473AEAD</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>DEFB0932-C0A2-A164-7F3A-7A4FD7474892</domain>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fechaFin" id="BB7A6FB2-58E2-5A97-542A-99EDDC3AC238">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>90838442-F4FB-3775-7C82-62534C87E1BB</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>DEFB0932-C0A2-A164-7F3A-7A4FD7474892</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="IdMedico" id="E5C35FE6-7819-AA56-9D0D-90A7D6E66A56">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>0DF6C903-6DBA-4CD9-1526-20FC4237CFAD</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D831898C-3011-CFF8-0B3E-E1AF044E98C2" referredColumn="140E43B8-E016-7D29-304B-25C4A03DEAAC"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="28DD16A0-BB13-5468-41FD-63086162018E" name="PK_MEDICO_SUPERVISOR">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>F18007A5-E135-2C51-BB54-75CFC7FF7BCC</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E5C35FE6-7819-AA56-9D0D-90A7D6E66A56"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AAFA5D39-1381-2708-479E-0D8CA96D9F6B" name="MEDICO_SUPERVISOR_MEDICO_FK">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>33B85FB9-7B4D-921F-FF32-4AECD0E64E48</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E5C35FE6-7819-AA56-9D0D-90A7D6E66A56"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

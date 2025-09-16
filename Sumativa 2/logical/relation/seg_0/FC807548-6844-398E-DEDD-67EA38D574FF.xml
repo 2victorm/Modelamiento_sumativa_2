@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_PAGO_TIPO" directorySegmentName="seg_0" id="FC807548-6844-398E-DEDD-67EA38D574FF">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>A7BB7260-40B4-C7BF-A571-830F6DCD296E</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="1B13DB2D-74BC-CBBD-097F-42F6EE68A73F" value="true"/>
+</engineerTo>
+<sourcePk>8B050EDF-BAE0-071C-8579-7C13A701A237</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>313DFAD6-DD81-AA1E-8547-187F34385019</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>D97D8446-8620-B228-C1C1-EA7A21AB17A5</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

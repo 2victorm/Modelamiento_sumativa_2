@@ -1,0 +1,101 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0436B809-CB0C-7A1C-456F-9D241C9D6718" name="RESULTADO_EXAMEN">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>4C0883B5-1CF4-66DA-470C-91EE15EDE91D</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idResultado" id="33CDD511-EAC0-21F8-966E-140F94230EC3">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>3AD80CA0-6526-6F51-B8B4-1D9B092DDEBD</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="resultado" id="1BD572BA-A8EB-0FB8-79EF-BB74D63B7584">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>18372BBF-476B-6045-1369-FA4F451E7DD3</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fechaResultado" id="745B65BB-8D14-41DD-906D-786A07E78A4B">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>BDD42415-F855-575B-2101-EC4776753F1F</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="idDetalle" id="8CFE2300-0C76-CDFD-D834-473F29075A7A">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>486941D7-9BDA-5AEA-6B5A-F1A4FEE89B94</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="E2B68C92-2EAC-DA81-C4C9-16E0501CA01D" referredColumn="8A53D8CE-7539-CD1C-C36F-2280C6AECBEE"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="416FEB67-855D-2A2E-F0E2-5E398CDD6688" name="PK_RES_EXAMEN">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>411096F0-642D-0C0D-E586-2AACDE4CBC10</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="33CDD511-EAC0-21F8-966E-140F94230EC3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AED5F7D8-B3F4-1228-2A74-53DC98651230" name="RESULTADO_EXAMEN__IDX">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>87342C19-6C1D-C3D3-2F30-208B78D3A927</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="8CFE2300-0C76-CDFD-D834-473F29075A7A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="02D0A029-6F59-06D1-92A1-6BF10F15096E" name="RES_EXAMEN_SOL_DETALLE_FK">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>87342C19-6C1D-C3D3-2F30-208B78D3A927</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8CFE2300-0C76-CDFD-D834-473F29075A7A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_DET_EXAMEN" directorySegmentName="seg_0" id="9721EE34-0860-5390-EF91-DA9778FED82B">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>3B91285D-71E2-EDB0-2F84-AD5A2A38DD3F</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="1B13DB2D-74BC-CBBD-097F-42F6EE68A73F" value="true"/>
+</engineerTo>
+<sourcePk>9B7FAD60-8C40-EDA4-3F8B-3D2B9D3A47F6</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>E5CE160B-F3B5-3B4D-5094-E01D50258712</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>E649800F-DE0D-8B3D-ADCE-C9F5B58D6311</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

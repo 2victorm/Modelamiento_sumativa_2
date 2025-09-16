@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1A71F0D2-35C9-A23F-0140-13325DF7155F" containerWithKeyObject="83D7456A-5915-E4C7-1BAF-9E325089BB1D" localFKIndex="2E7D5AAC-8D23-B41C-F064-12656C32FAC8" name="SOL_DETALLE_SOL_EXAMEN_FK">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>8559DD98-1B59-EAC3-F305-E3617F146F36</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<referredTableLongName>SOLICITUD_EXAMEN</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>8D41987C-240A-7E87-C8C6-99DB58EAC1C0</referredTableID>
+<keyObject>4D5BCDEC-7423-3701-613F-A4B3C200CC55</keyObject>
+<referredKeyID>4D5BCDEC-7423-3701-613F-A4B3C200CC55</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idSolicitud</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8D41987C-240A-7E87-C8C6-99DB58EAC1C0" name="SOLICITUD_EXAMEN">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>32961BCD-0C0E-9E3C-FDC6-496D45B1E600</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="idSolicitud" id="00BCED92-E043-73CA-F813-638D4F3139D8">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>071F3ACF-6ADB-5ADA-D546-CDD194F6C533</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>20</dataTypePrecision>
+<ownDataTypeParameters>,20,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="idAtencion" id="BB778F74-3AF9-170B-F7D8-9F113FFF406D">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>1A18E84E-CF3B-ED15-F0C8-070E13CE4FC0</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="0E0C5AED-0B47-A7D4-F2A7-5FB90B9432BF" referredColumn="94D08CB0-4FDB-487A-D7D7-386741B337C7"/>
+</associations>
+</Column>
+<Column name="fechaSolicitud" id="60555466-E59D-D931-576F-932CD8D29799">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>ED1196A6-38F7-FCD7-5988-B3B63C079E0D</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<defaultValue>SYSDATE</defaultValue>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="observacion" id="87F86F5A-8A66-015F-FC51-3CB3995C0524">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>69063C01-0219-43BF-2627-EAF2D33D45B9</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>300</dataTypeSize>
+<ownDataTypeParameters>300,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4D5BCDEC-7423-3701-613F-A4B3C200CC55" name="PK_SOLIC_EXAMEN">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>3664471F-0F0B-4B30-0AE2-618DF9862BEF</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="00BCED92-E043-73CA-F813-638D4F3139D8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0251530A-5CF9-AC09-3865-F19FCAB8D623" name="SOLICITUD_EXAMEN_ATENCION_FK">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>7A2EFEC3-EE7C-1144-C6FE-1AF72191A083</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BB778F74-3AF9-170B-F7D8-9F113FFF406D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="BE8C6DE2-E9C7-03B4-2B6A-BAFCDF8904F4" containerWithKeyObject="312AA3BC-4DE3-1356-37BC-26B9FD201F82" localFKIndex="45F5D288-91C2-60AF-381D-B1E61BB61F99" name="PAGO_TIPO_PAGO_FK">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 23:48:19 UTC</createdTime>
+<generatorID>FC807548-6844-398E-DEDD-67EA38D574FF</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<referredTableLongName>TIPO_PAGO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>6F7E5F6F-DF66-E9EF-4DE4-B8A49778050D</referredTableID>
+<keyObject>26B25CB9-B380-F8B7-D918-6D94DC84B9D4</keyObject>
+<referredKeyID>26B25CB9-B380-F8B7-D918-6D94DC84B9D4</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>idTipoPago</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

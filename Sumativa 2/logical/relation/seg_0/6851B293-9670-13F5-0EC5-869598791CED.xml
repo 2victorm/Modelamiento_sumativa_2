@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_COMUNA_REGION" directorySegmentName="seg_0" id="6851B293-9670-13F5-0EC5-869598791CED">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>C00E5F81-253E-E677-557F-4AF55C8F22B3</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="1B13DB2D-74BC-CBBD-097F-42F6EE68A73F" value="true"/>
+</engineerTo>
+<sourcePk>A53BC397-080B-78E2-9DC6-7A486E22DA77</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>648A67CF-B517-D137-E60B-EECF5BA19A31</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>B3B393CD-E87E-4096-C4E9-39266530B3EB</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

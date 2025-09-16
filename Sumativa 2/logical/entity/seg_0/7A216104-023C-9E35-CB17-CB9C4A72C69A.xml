@@ -1,0 +1,138 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="7A216104-023C-9E35-CB17-CB9C4A72C69A" name="ATENCION">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:33 UTC</createdTime>
+<generatorID>00C45AA9-7133-602B-A6FD-88A405EF63BE</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="idAtencion" id="79B33A06-91CF-B9BE-DAA0-8F27949B8474">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:33 UTC</createdTime>
+<generatorID>BFC5AD3A-E875-1BDD-C70F-CF53EB6F2E33</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,15,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_hora" id="8DF03056-C0D5-8E94-AF86-6E39DD06BD37">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:33 UTC</createdTime>
+<generatorID>6B1C421B-C7C2-3EA8-2BE8-F6A70F3D3FE0</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT047</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="idTipoAtencion" id="849B4B75-1622-EE8E-A033-0B8DF08F283A">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:33 UTC</createdTime>
+<generatorID>6DB7B1AD-6778-DA68-E922-C4D39F6099C9</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<referedAttribute>301D082F-BF4C-0A5D-FDFB-EB78B859D89D</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="diagnostico" id="73F4898A-FB7A-0E1A-7870-AEFE3A8803AB">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:33 UTC</createdTime>
+<generatorID>487B24B2-2CF4-93DB-E67F-6DD9E8325B14</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500</dataTypeSize>
+<ownDataTypeParameters>500,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="idCita" id="04113307-5CC2-592F-D1C2-673C7C41F60C">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:33 UTC</createdTime>
+<generatorID>8AB86C29-5F7B-D95B-E6A1-F21A9937D7BF</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<referedAttribute>EA431E3D-250F-1101-480B-39A6D784851B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="IdPaciente" id="18D7F762-C6D0-9832-A905-18CEA4EF7D20">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 21:26:23 UTC</createdTime>
+<generatorID>1A9DDE35-57DF-31C6-5B4E-83C6A3FDB108</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<referedAttribute>24736CB2-FB09-7D54-BEAE-E511C845827B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="IdMedico" id="B5148076-F4D1-A111-DF98-8D6082232E5D">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 22:32:15 UTC</createdTime>
+<generatorID>A0B0BBCD-8466-1964-2D60-74DC45DF543E</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<referedAttribute>8CBBCEF5-AF57-6583-B6CA-438CD5DFB855</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>15</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="30289CE6-1D1F-7879-4797-EEEE899FCC85" name="PK ATENCION">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:33 UTC</createdTime>
+<generatorID>0CB32583-F1D5-129D-3519-19E3CA314B4C</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>79B33A06-91CF-B9BE-DAA0-8F27949B8474</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

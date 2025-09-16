@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_ATENCION_PACIENTE" directorySegmentName="seg_0" id="1A9DDE35-57DF-31C6-5B4E-83C6A3FDB108">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>DAE0620F-1F23-BEF2-713D-994BE76FDC11</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="1B13DB2D-74BC-CBBD-097F-42F6EE68A73F" value="true"/>
+</engineerTo>
+<sourcePk>9AFABCA5-8B70-26BF-3294-B5CB9E438A1D</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>8CCC8E58-9ADE-F565-4B8B-51199549D643</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>7A216104-023C-9E35-CB17-CB9C4A72C69A</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

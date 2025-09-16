@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="12FE3D9C-9837-32FC-F6FC-35AD7184BCD6" mainViewID="EBB39B4C-B465-49E2-5914-E15F74FFA876">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:12:26 UTC</createdTime>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

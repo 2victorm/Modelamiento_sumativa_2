@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="FK_DERIVACION_ATENCION" directorySegmentName="seg_0" id="BEBFA5E7-0B50-07A7-A39B-DBB0CDF8EC05">
+<createdBy>victo</createdBy>
+<createdTime>2025-09-13 19:13:34 UTC</createdTime>
+<generatorID>29C09959-AA87-EDE6-6475-28E34DDCF75E</generatorID>
+<ownerDesignName>Sumativa 2</ownerDesignName>
+<engineerTo>
+<item key="46035627-597E-B546-B5BA-7A45153998BE" value="true"/>
+</engineerTo>
+<sourcePk>30289CE6-1D1F-7879-4797-EEEE899FCC85</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>7A216104-023C-9E35-CB17-CB9C4A72C69A</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>F00FFB5E-E194-138A-1AE4-B246CCAC29DD</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
